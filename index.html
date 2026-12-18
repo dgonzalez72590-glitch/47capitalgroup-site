@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="47 Capital Group: real estate, land and development in Southeast Houston. Buyers, sellers, duplexes, land, and commercial property. Hablo español. Brokered by Myhan Realty LLC.">
+<link rel="canonical" href="https://47capitalgroup.com/">
+<meta property="og:title" content="47 Capital Group | Southeast Houston Real Estate">
+<meta property="og:description" content="See the homes. See the numbers. See what's possible.">
+<meta property="og:url" content="https://47capitalgroup.com/">
+<meta property="og:image" content="https://47capitalgroup.com/img/unit-b-1.jpg">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<title>47 Capital Group | Southeast Houston Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#ECEAE4;
+  --surface:#F6F5F1;
+  --ink:#15191B;
+  --ink-2:#4A5357;
+  --line:#CFCCC3;
+  --steel:#24454A;
+  --steel-ink:#F2F0EA;
+  --amber:#A8741A;
+  --amber-soft:#E9D6AE;
+  --seg-1:#24454A;
+  --seg-2:#6D8C8F;
+  --seg-3:#A8741A;
+  --seg-4:#C9B48A;
+  --display:"Big Shoulders Display","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --body:"Instrument Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#101416;--surface:#172023;--ink:#E8E5DD;--ink-2:#A3ABAD;--line:#2B3639;
+    --steel:#1E3A3F;--steel-ink:#E8E5DD;--amber:#E0AE4E;--amber-soft:#3A301C;
+    --seg-1:#7FA6A9;--seg-2:#4C6E72;--seg-3:#E0AE4E;--seg-4:#8C7A55;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#101416;--surface:#172023;--ink:#E8E5DD;--ink-2:#A3ABAD;--line:#2B3639;
+  --steel:#1E3A3F;--steel-ink:#E8E5DD;--amber:#E0AE4E;--amber-soft:#3A301C;
+  --seg-1:#7FA6A9;--seg-2:#4C6E72;--seg-3:#E0AE4E;--seg-4:#8C7A55;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;padding-inline:20px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--wrap);margin-inline:auto}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.95;letter-spacing:.005em;text-wrap:balance;margin:0;text-transform:uppercase}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--ground);border-bottom:1px solid var(--line);margin-inline:-20px;padding:12px 20px}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand b{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.02em;text-transform:uppercase}
+.brand b span{color:var(--amber)}
+.brand small{font-family:var(--body);font-size:13px;font-weight:600;color:var(--ink-2);margin-top:4px;letter-spacing:.02em}
+nav.main{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav.main a{text-decoration:none;color:var(--ink-2)}
+nav.main a:hover{color:var(--ink)}
+.call{font-family:var(--mono);font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--ink);padding:8px 14px;white-space:nowrap}
+.call:hover{background:var(--ink);color:var(--ground)}
+@media (max-width:900px){nav.main{display:none}}
+@media (max-width:420px){.call{font-size:12.5px;padding:7px 10px}.brand b{font-size:21px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-block:72px 64px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(52px,7.4vw,104px);margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lede{max-width:560px;margin-top:26px;font-size:19px;color:var(--ink-2)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;font-weight:600;font-size:16px;text-decoration:none;padding:14px 22px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:var(--body)}
+.btn.solid{background:var(--ink);color:var(--ground)}
+.btn.solid:hover{background:var(--steel);border-color:var(--steel);color:var(--steel-ink)}
+.btn:not(.solid):hover{background:var(--surface)}
+.territory{background:var(--steel);color:var(--steel-ink);padding:22px}
+.territory .eyebrow{color:color-mix(in srgb,var(--steel-ink) 70%,transparent)}
+.zips{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:color-mix(in srgb,var(--steel-ink) 22%,transparent);margin-top:16px;border:1px solid color-mix(in srgb,var(--steel-ink) 22%,transparent)}
+.zip{background:var(--steel);padding:14px 14px 16px}
+.zip .z{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;letter-spacing:.02em}
+.zip .n{font-size:13px;margin-top:6px;color:color-mix(in srgb,var(--steel-ink) 78%,transparent);line-height:1.35}
+.territory .foot{font-family:var(--mono);font-size:12px;margin-top:14px;color:color-mix(in srgb,var(--steel-ink) 70%,transparent)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:40px;padding-block:48px}}
+
+/* photos */
+.photo{margin:0;position:relative;overflow:hidden;background:var(--line)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:0;bottom:0;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#F2F0EA;background:rgba(21,25,27,.72);padding:7px 10px}
+.band{margin-top:0;aspect-ratio:21/8;max-width:100%}
+@media (max-width:700px){.band{aspect-ratio:4/3}}
+.svc .photo{aspect-ratio:4/3;max-width:100%;margin-bottom:6px}
+.case{position:relative;isolation:isolate}
+.case::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,25,27,.55),rgba(21,25,27,.92)),var(--case-img) center/cover no-repeat}
+.case,.case h3{color:#F2F0EA}
+.case .eyebrow,.case .facts{color:rgba(242,240,234,.72)!important}
+.case p{color:rgba(242,240,234,.86)}
+.gallery{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;aspect-ratio:3/2;max-width:100%}
+.gallery .photo:first-child{grid-row:1/3}
+.portrait{aspect-ratio:1/1;max-width:280px;width:100%}
+.night{aspect-ratio:21/7;max-width:100%;margin-bottom:48px}
+@media (max-width:700px){.night{aspect-ratio:16/9}}
+
+/* sections */
+section.block{padding-block:88px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:end;margin-bottom:48px}
+.sec-head h2{font-size:clamp(40px,5vw,68px)}
+.sec-head p{color:var(--ink-2);max-width:60ch}
+@media (max-width:800px){.sec-head{grid-template-columns:1fr;gap:18px}section.block{padding-block:64px}}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.svc{padding:26px 26px 30px 0;display:flex;flex-direction:column;gap:12px}
+.svc+.svc{padding-left:26px;border-left:1px solid var(--line)}
+.svc h3{font-size:34px}
+.svc p{color:var(--ink-2)}
+.svc ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15.5px}
+.svc li{padding-left:16px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:2px;background:var(--amber)}
+@media (max-width:860px){.services{grid-template-columns:1fr}.svc,.svc+.svc{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:step}
+.step{padding:22px 22px 22px 0;border-top:1px solid var(--line)}
+.step+.step{padding-left:22px}
+.step .num{font-family:var(--mono);font-size:13px;color:var(--amber);font-weight:500}
+.step h3{font-size:26px;margin:10px 0 8px}
+.step p{font-size:15.5px;color:var(--ink-2)}
+@media (max-width:860px){.process{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0}}
+@media (max-width:520px){.process{grid-template-columns:1fr}.step,.step+.step{padding-left:0}}
+
+/* numbers */
+.calc{display:grid;grid-template-columns:1fr 1.1fr;gap:0;background:var(--surface);border:1px solid var(--line)}
+.calc .inputs{padding:28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button{font-family:var(--mono);font-size:14px;padding:8px 12px;border:1px solid var(--line);background:var(--ground);color:var(--ink);cursor:pointer}
+.presets button[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:13px;font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--ground);border:1px solid var(--line);padding:11px 12px;border-radius:0;width:100%}
+input.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.calc .out{padding:28px;display:flex;flex-direction:column;gap:20px}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(64px,8vw,96px);line-height:.9;font-variant-numeric:tabular-nums}
+.big small{font-family:var(--body);font-weight:500;font-size:16px;color:var(--ink-2);margin-left:6px}
+.bar{display:flex;height:14px;width:100%;background:var(--line)}
+.bar span{display:block;height:100%;transition:width .3s ease}
+.legend{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.legend div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:10px;vertical-align:middle}
+.legend .mono{font-weight:500}
+.cash{display:flex;justify-content:space-between;gap:12px;background:var(--amber-soft);padding:14px 16px;font-size:15.5px}
+.fine{font-size:13px;color:var(--ink-2);line-height:1.5}
+@media (max-width:860px){.calc{grid-template-columns:1fr}.calc .inputs{border-right:0;border-bottom:1px solid var(--line)}}
+@media (max-width:420px){.row2{grid-template-columns:1fr}.calc .inputs,.calc .out{padding:20px}}
+
+/* proof */
+.proof{display:grid;grid-template-columns:1fr;gap:24px}
+.listings{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.listing{border:1px solid var(--ink);display:flex;flex-direction:column;background:var(--surface)}
+.listing .body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:14px}
+.listing h3{font-size:clamp(30px,3.2vw,40px)}
+.listing .price{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
+.listing .price small{font-family:var(--body);font-weight:500;font-size:15px;color:var(--ink-2);margin-left:4px}
+.listing dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15.5px}
+.listing dt{color:var(--ink-2)}
+.listing dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.listing .gallery{aspect-ratio:3/2}
+.lot{aspect-ratio:4/3;max-width:100%;background:var(--steel);display:flex;align-items:flex-end}
+.tag.sale{background:var(--steel);color:var(--steel-ink)}
+.case{min-height:380px}
+.proof.with-photo{grid-template-columns:1.25fr 1fr;align-items:stretch}
+.closing{margin:0;aspect-ratio:3/4;max-width:100%}
+@media (max-width:860px){.proof.with-photo{grid-template-columns:1fr}.closing{aspect-ratio:4/5}}
+@media (max-width:860px){.listings{grid-template-columns:1fr}.listing .body{padding:22px}}
+.case{background:var(--ink);color:var(--ground);padding:36px;display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.case .eyebrow{color:color-mix(in srgb,var(--ground) 65%,transparent)}
+.case h3{font-size:clamp(38px,4.4vw,56px)}
+.case p{color:color-mix(in srgb,var(--ground) 80%,transparent);max-width:52ch}
+.case .facts{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--mono);font-size:13.5px;color:color-mix(in srgb,var(--ground) 80%,transparent)}
+.lease{border:1px solid var(--ink);padding:30px;display:flex;flex-direction:column;gap:14px}
+.tag{align-self:flex-start;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--amber);color:#15191B;padding:4px 8px}
+.lease h3{font-size:36px}
+.lease dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15.5px}
+.lease dt{color:var(--ink-2)}
+.lease dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+@media (max-width:860px){.proof{grid-template-columns:1fr}.case,.lease{padding:26px}}
+
+/* territory table */
+.map{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.map > div{padding:20px 20px 22px 0;border-bottom:1px solid var(--line)}
+.map > div:not(:nth-child(3n+1)){padding-left:20px;border-left:1px solid var(--line)}
+.map .z{font-family:var(--display);font-weight:800;font-size:44px;line-height:1}
+.map .n{font-size:15px;color:var(--ink-2);margin-top:6px}
+.corridor{margin-top:40px;display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline}
+.corridor p{font-size:16.5px}
+@media (max-width:760px){.map{grid-template-columns:1fr 1fr}.map > div:not(:nth-child(3n+1)){padding-left:0;border-left:0}.map > div:nth-child(even){padding-left:18px;border-left:1px solid var(--line)}.corridor{grid-template-columns:1fr;gap:8px}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}
+.about .quote{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.08;text-transform:uppercase;text-wrap:balance}
+.about .quote span{color:var(--amber)}
+.about .copy{display:flex;flex-direction:column;gap:16px;max-width:62ch}
+.about .copy p{color:var(--ink-2)}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.creds span{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);padding:5px 9px}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+.direct{display:flex;flex-direction:column;gap:22px}
+.direct .line{border-top:1px solid var(--line);padding-top:14px}
+.direct .v{font-family:var(--mono);font-size:22px;font-weight:500;margin-top:4px;word-break:break-word;user-select:all}
+.copybtn{font-family:var(--mono);font-size:12px;border:1px solid var(--line);background:transparent;color:var(--ink-2);padding:4px 8px;cursor:pointer;margin-left:10px;vertical-align:middle}
+form.lead{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--surface);border:1px solid var(--line);padding:28px}
+form.lead .full{grid-column:1/-1}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.consent input{width:18px;height:18px;margin-top:2px;flex:none}
+.formmsg{grid-column:1/-1;background:var(--amber-soft);padding:14px 16px;font-size:15.5px}
+@media (max-width:860px){.contact{grid-template-columns:1fr;gap:36px}}
+@media (max-width:520px){form.lead{grid-template-columns:1fr;padding:20px}}
+
+/* footer */
+footer.site{padding-block:48px 56px;font-size:14px;color:var(--ink-2)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.ft h4{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--ink);margin:0 0 12px}
+.ft ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ft .brand b{font-size:28px;color:var(--ink)}
+.ft .brand small{font-size:15px}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px}
+.legal .eho{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:760px){.ft{grid-template-columns:1fr}}
+
+/* brokerage listings */
+#brokerage-listings .bl-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.bl-chip{font-family:var(--body);font-size:14px;font-weight:500;padding:8px 14px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.bl-chip.on{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.bl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.bl-card{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.bl-card[hidden]{display:none}
+.bl-ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--line)}
+.bl-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.bl-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.bl-body .tag{align-self:flex-start}
+.bl-price{font-family:var(--display);font-weight:800;font-size:26px;line-height:1.1;margin-top:6px}
+.bl-body h3{font-family:var(--body);font-size:16px;font-weight:600;margin:2px 0 0;line-height:1.3}
+.bl-city{margin:0;font-size:14px;color:var(--ink-2)}
+.bl-det{margin:4px 0 0;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.bl-links{margin:auto 0 0;padding-top:12px;display:flex;gap:16px;font-size:14px;font-weight:600}
+.bl-links a{color:var(--steel)}
+.bl-note{margin-top:18px}
+.svc .photo img{filter:saturate(.72) contrast(1.06)}
+.svc-cta{align-self:flex-start;margin-top:auto}
+
+.hero{position:relative;isolation:isolate}
+.herobg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:.2;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.herobg{display:none}}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.vcard{background:var(--surface);border:1px solid var(--line);padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;font:inherit;color:inherit}
+.vcard .vf{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;display:block}
+.vcard img,.vcard video{width:100%;height:100%;object-fit:cover;display:block}
+.vcard .vp{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(21,25,27,.72);border:2px solid var(--steel-ink)}
+.vcard .vp:after{content:"";position:absolute;left:21px;top:15px;border-left:16px solid var(--steel-ink);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.vcard .vt{padding:12px 14px 14px;font-weight:600;font-size:15px;line-height:1.3}
+.vcard:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.vcta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+@media (max-width:980px){.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.vgrid{grid-template-columns:1fr 1fr;gap:12px}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"RealEstateAgent",
+  "name":"47 Capital Group",
+  "alternateName":"47CapitalGroup",
+  "url":"https://47capitalgroup.com",
+  "telephone":"+1-346-597-5768",
+  "email":"david@47capitalgroup.com",
+  "slogan":"See the homes. See the numbers. See what's possible.",
+  "founder":{"@type":"Person","name":"David Gonzalez","jobTitle":"Texas REALTOR®, licensed sales agent"},
+  "parentOrganization":{"@type":"RealEstateAgent","name":"Myhan Realty LLC","address":{"@type":"PostalAddress","streetAddress":"7900 Westheimer Rd #205","addressLocality":"Houston","addressRegion":"TX","postalCode":"77063","addressCountry":"US"}},
+  "areaServed":["Houston, TX 77003","Houston, TX 77011","Houston, TX 77023","Houston, TX 77061","Houston, TX 77087","Houston, TX 77017","Pasadena, TX","Deer Park, TX","La Porte, TX","Baytown, TX","Pearland, TX","Dickinson, TX","League City, TX"],
+  "sameAs":["https://www.har.com/david-gonzalez/agent_davidtxrea","https://www.instagram.com/supadave90/","https://www.facebook.com/DavidTXRealEstate/"]
+}
+</script>
+</head>
+<body>
+
+
+<header class="site">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="47 Capital Group, brokered by Myhan Realty LLC">
+      <b><span>47</span> Capital Group</b>
+      <small>Myhan Realty LLC</small>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Buy · Sell · Lease</a>
+      <a href="#numbers">The numbers</a>
+      <a href="#watch">Watch</a>
+      <a href="#listings">Listings</a>
+      <a href="/sell">Sell</a>
+      <a href="/ventures">Ventures</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call" href="tel:+13465975768">346-597-5768</a>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <section class="hero" aria-labelledby="h1">
+    <video class="herobg" autoplay muted loop playsinline preload="metadata" poster="/watch/hero-loop.jpg" aria-hidden="true"><source src="/watch/hero-loop.mp4" type="video/mp4"></video>
+    <div>
+      <p class="eyebrow">Real estate · Land · Southeast Houston</p>
+      <h1 id="h1">See the homes. See the numbers. <em>See what's possible.</em></h1>
+      <p class="lede">47 Capital Group is real estate, land and development in Southeast Houston. Buyers, sellers, and owners of land and commercial property. Every move starts with the numbers and a clear path to the closing table.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#services">Start with your numbers</a>
+        <a class="btn" href="#contact">Talk to David</a>
+      </div>
+      <p class="eyebrow" style="margin-top:22px">Hablo español · Call or text 346-597-5768</p>
+    </div>
+    <aside class="territory" aria-label="Core service area">
+      <p class="eyebrow">Home territory</p>
+      <div class="zips">
+        <div class="zip"><div class="z mono-num">77003</div><div class="n">EaDo · Downtown East</div></div>
+        <div class="zip"><div class="z">77011</div><div class="n">Second Ward · Magnolia Park</div></div>
+        <div class="zip"><div class="z">77023</div><div class="n">Eastwood · Idylwood · Pecan Park</div></div>
+        <div class="zip"><div class="z">77087</div><div class="n">Park Place · Golfcrest</div></div>
+        <div class="zip"><div class="z">77017</div><div class="n">Meadowbrook · Allendale</div></div>
+        <div class="zip"><div class="z">77061</div><div class="n">Hobby · Glenbrook Valley</div></div>
+      </div>
+      <p class="foot">Commercial reach: Pasadena to Galveston County</p>
+    </aside>
+  </section>
+
+  <figure class="photo band">
+    <img src="https://images.unsplash.com/photo-1701233605035-74b7a05d78e6?w=2000&q=72&auto=format&fit=crop" alt="Aerial view of Houston neighborhoods with the downtown skyline on the horizon" width="2000" height="762" fetchpriority="high">
+    <figcaption>Houston · Neighborhoods first</figcaption>
+  </figure>
+
+  <section class="block" id="services" aria-labelledby="svc-h">
+    <div class="sec-head">
+      <h2 id="svc-h">Three lanes. One standard.</h2>
+      <p>Residential buyers, sellers, and commercial property. The standard is the same in every lane: know the numbers before anyone signs anything.</p>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1643804926339-e94f0a655185?w=1000&q=72&auto=format&fit=crop" alt="House keys on a dark wood table" loading="lazy" width="1000" height="750"></figure>
+        <p class="eyebrow">Buyers</p>
+        <h3>Buy with a plan</h3>
+        <p>From first home to a duplex that pays part of the mortgage. You see the monthly payment before you see the house.</p>
+        <ul>
+          <li>First-time buyers and renters ready to own</li>
+          <li>FHA and self-employed buyers</li>
+          <li>Duplexes: live in one side, rent the other</li>
+          <li>Pre-approval through a licensed lender partner</li>
+          <li>The order: payment, pre-approval, tour, close</li>
+        </ul>
+        <a class="btn svc-cta" href="#numbers">See your monthly payment</a>
+      </div>
+      <div class="svc">
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1597026405082-eda9beae7513?w=1000&q=72&auto=format&fit=crop" alt="Aerial view of residential lots and streets" loading="lazy" width="1000" height="750"></figure>
+        <p class="eyebrow">Sellers</p>
+        <h3>List with leverage</h3>
+        <p>Pricing built on real comps and price per square foot, marketed to the buyers who are actually active in your zip code.</p>
+        <ul>
+          <li>Comparative market analysis</li>
+          <li>HAR MLS exposure and syndication</li>
+          <li>Residential, land, and lots</li>
+          <li>Negotiation through closing</li>
+        </ul>
+        <a class="btn svc-cta" href="/sell" data-goal="Sell a property">Get your price</a>
+      </div>
+      <div class="svc">
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1691635188006-78cfe07dadcc?w=1000&q=72&auto=format&fit=crop" alt="Aerial view of an industrial freeway corridor at sunset" loading="lazy" width="1000" height="750"></figure>
+        <p class="eyebrow">Commercial</p>
+        <h3>Own your space</h3>
+        <p>Warehouses, flex, retail, yard space, and commercial land across the Southeast Houston corridor. Sale, lease, or seller-financed.</p>
+        <ul>
+          <li>Tenant and landlord leasing</li>
+          <li>Owner-user acquisitions</li>
+          <li>Seller-finance structures</li>
+          <li>Industrial and small-business operators</li>
+        </ul>
+        <a class="btn svc-cta" href="#land">Send the address</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="numbers" aria-labelledby="num-h">
+    <div class="sec-head">
+      <h2 id="num-h">What does $400K actually cost per month?</h2>
+      <p>Pick a price band or enter your own. This is the same first conversation every 47 Capital Group buyer has. Change any number and the payment updates.</p>
+    </div>
+    <div class="calc">
+      <div class="inputs">
+        <div class="field">
+          <label id="preset-l">Price band</label>
+          <div class="presets" role="group" aria-labelledby="preset-l">
+            <button type="button" data-p="300000">$300K</button>
+            <button type="button" data-p="400000" aria-pressed="true">$400K</button>
+            <button type="button" data-p="500000">$500K</button>
+            <button type="button" data-p="600000">$600K</button>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="price">Home price ($)</label><input class="num" id="price" type="number" inputmode="numeric" value="400000" min="50000" step="5000"></div>
+          <div class="field"><label for="down">Down payment (%)</label><input class="num" id="down" type="number" inputmode="decimal" value="3.5" min="0" max="100" step="0.5"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="rate">Interest rate (%)</label><input class="num" id="rate" type="number" inputmode="decimal" value="6.5" min="0" max="20" step="0.125"></div>
+          <div class="field"><label for="term">Loan term</label>
+            <select id="term"><option value="30" selected>30 years</option><option value="15">15 years</option></select>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="tax">Property tax rate (%)</label><input class="num" id="tax" type="number" inputmode="decimal" value="2.3" min="0" max="5" step="0.05"></div>
+          <div class="field"><label for="ins">Home insurance ($/yr)</label><input class="num" id="ins" type="number" inputmode="numeric" value="3000" min="0" step="100"></div>
+        </div>
+        <p class="fine">Defaults are starting assumptions for Houston, not quotes. Property tax rates vary by school district and MUD. Your lender sets your actual rate.</p>
+      </div>
+      <div class="out" aria-live="polite">
+        <div>
+          <p class="eyebrow">Estimated monthly payment</p>
+          <div class="big" id="total">$0<small>/mo</small></div>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <span id="b-pi" style="background:var(--seg-1)"></span>
+          <span id="b-tax" style="background:var(--seg-2)"></span>
+          <span id="b-ins" style="background:var(--seg-3)"></span>
+          <span id="b-mi" style="background:var(--seg-4)"></span>
+        </div>
+        <div class="legend">
+          <div><span><i style="background:var(--seg-1)"></i>Principal and interest</span><span class="mono" id="v-pi">$0</span></div>
+          <div><span><i style="background:var(--seg-2)"></i>Property tax</span><span class="mono" id="v-tax">$0</span></div>
+          <div><span><i style="background:var(--seg-3)"></i>Homeowners insurance</span><span class="mono" id="v-ins">$0</span></div>
+          <div><span><i style="background:var(--seg-4)"></i>Mortgage insurance</span><span class="mono" id="v-mi">$0</span></div>
+        </div>
+        <div class="cash"><span>Cash to close, rough estimate</span><span class="mono" id="v-cash">$0</span></div>
+        <p class="fine">Estimate only. Not a loan offer or commitment to lend. Mortgage insurance is estimated at 0.55% per year when down payment is under 20%. Cash to close adds about 3% of price for closing costs, before any seller credits or assistance programs. Loan approval and terms come from a licensed mortgage lender.</p>
+        <a class="btn solid" href="#contact" style="align-self:flex-start">Get the real numbers for your situation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="watch" aria-labelledby="watch-h">
+    <div class="sec-head">
+      <h2 id="watch-h">Watch. Short videos, straight numbers.</h2>
+      <p>David on renting, selling and what to check before you list a Southeast Houston property. Tap a video to play.</p>
+    </div>
+    <div class="vgrid">
+        <button type="button" class="vcard" data-v="online-estimate" aria-label="Play: The online estimate"><span class="vf"><img src="/watch/online-estimate.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">The online estimate</span></button>
+        <button type="button" class="vcard" data-v="seven-new-gates" aria-label="Play: Seven new gates"><span class="vf"><img src="/watch/seven-new-gates.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Seven new gates</span></button>
+        <button type="button" class="vcard" data-v="inherited-a-house" aria-label="Play: Inherited a house?"><span class="vf"><img src="/watch/inherited-a-house.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Inherited a house?</span></button>
+        <button type="button" class="vcard" data-v="telephone-road" aria-label="Play: Telephone Road"><span class="vf"><img src="/watch/telephone-road.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Telephone Road</span></button>
+        <button type="button" class="vcard" data-v="the-number" aria-label="Play: The number"><span class="vf"><img src="/watch/the-number.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">The number</span></button>
+        <button type="button" class="vcard" data-v="move-out-notice" aria-label="Play: Move-out notice"><span class="vf"><img src="/watch/move-out-notice.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Move-out notice</span></button>
+        <button type="button" class="vcard" data-v="rent-ready" aria-label="Play: Rent ready"><span class="vf"><img src="/watch/rent-ready.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Rent ready</span></button>
+        <button type="button" class="vcard" data-v="renters-send-4-things" aria-label="Play: Renters: send me 4 things"><span class="vf"><img src="/watch/renters-send-4-things.jpg" alt="" loading="lazy"><span class="vp"></span></span><span class="vt">Renters: send me 4 things</span></button>
+    </div>
+    <div class="vcta"><a class="btn solid" href="#contact">Talk to David</a><span>Call or text 346-597-5768. Hablo español.</span></div>
+  </section>
+  <section class="block" id="listings" aria-labelledby="list-h">
+    <div class="sec-head">
+      <h2 id="list-h">Active listings</h2>
+      <p>Current 47 Capital Group listings on HAR. Showings by appointment. Call or text 346-597-5768.</p>
+    </div>
+    <div class="listings">
+      <article class="listing">
+        <figure class="photo lot"><img id="af-img" src="/img/angelfish-plat.jpg" alt="Aerial plat view of 3131 Angelfish Cove, three combined lots outlined, Bay Oaks Harbor, Baytown" loading="lazy" width="1024" height="768"></figure>
+        <div class="body">
+          <span class="tag sale">For sale · Land</span>
+          <h3>3131 Angelfish Cove</h3>
+          <p class="fine" style="font-size:15px">Bay Oaks Harbor, Baytown, TX 77523</p>
+          <div class="price">$124,900</div>
+          <p style="color:var(--ink-2)">Rare 0.41-acre corner lot made of three combined platted lots. Dual street access from Bay Island Blvd and Angelfish Cove Dr. Flood Zone X500, outside the Special Flood Hazard Area. Community pool, playground, and pier on Cedar Bayou within walking distance.</p>
+          <dl>
+            <dt>Lot size</dt><dd>18,060 sq ft · 0.41 ac</dd>
+            <dt>Utilities</dt><dd>Public water · Public sewer</dd>
+            <dt>Legal</dt><dd>Lots 8, 9, 10 · Blk 9</dd>
+            <dt>Restrictions</dt><dd>Deed restricted · HOA $50/yr</dd>
+            <dt>HAR MLS#</dt><dd>22534713</dd>
+          </dl>
+          <a class="btn solid" href="https://www.har.com/homedetail/3131-angelfish-cv-baytown-tx-77523/3579634" target="_blank" rel="noopener" style="align-self:flex-start">View on HAR.com</a>
+        </div>
+      </article>
+      <article class="listing">
+        <div class="gallery">
+          <figure class="photo"><img src="/img/unit-b-1.jpg" alt="221 Armstrong St exterior" loading="lazy"></figure>
+          <figure class="photo"><img src="/img/unit-b-3.jpg" alt="221 Armstrong St Unit B living area" loading="lazy"></figure>
+          <figure class="photo"><img src="/img/unit-b-5.jpg" alt="221 Armstrong St Unit B bathroom" loading="lazy"></figure>
+        </div>
+        <div class="body">
+          <span class="tag">Pending · Lease</span>
+          <h3>221 Armstrong St, Unit B</h3>
+          <p class="fine" style="font-size:15px">Clinton Park, Houston, TX 77029</p>
+          <div class="price">$1,900<small>/mo</small></div>
+          <p style="color:var(--ink-2)">New-construction 3 bed, 2 bath duplex unit. Lease pending, starting November 1.</p>
+          <dl>
+            <dt>Included</dt><dd>Fridge · Washer · Dryer</dd>
+            <dt>Pets</dt><dd>Not permitted</dd>
+            <dt>HAR MLS#</dt><dd>14908513</dd>
+          </dl>
+          <a class="btn solid" href="https://www.har.com/homedetail/221-armstrong-st-houston-tx-77029/3145207" target="_blank" rel="noopener" style="align-self:flex-start">View on HAR.com</a>
+        </div>
+      </article>
+    </div>
+    <p style="margin-top:28px"><a class="btn" href="https://www.har.com/david-gonzalez/agent_davidtxrea" target="_blank" rel="noopener">Search every Houston listing on my HAR profile</a></p>
+  </section>
+
+  <section class="block" id="work" aria-labelledby="work-h">
+    <div class="sec-head">
+      <h2 id="work-h">Track record</h2>
+      <p>Real transactions, added as they close.</p>
+    </div>
+    <div class="proof with-photo">
+      <article class="case" style="--case-img:url('/img/unit-b-1.jpg')">
+        <p class="eyebrow">Closed · Buyer representation</p>
+        <h3>Live in one side. Rent the other.</h3>
+        <p>A first-time buyer came in through a single ad inquiry and closed on a new-construction duplex in Southeast Houston with FHA financing. One unit is home. The other is leased to help carry the mortgage.</p>
+        <div class="facts"><span>New construction</span><span>FHA</span><span>Duplex · 2 units</span><span>Clinton Park</span></div>
+      </article>
+      <figure class="photo closing"><img src="/closing-day.jpg" alt="Closing day for a first-time duplex buyer at WFG National Title in Houston" loading="lazy" width="900" height="1200"><figcaption>Closing day · WFG National Title</figcaption></figure>
+
+
+    </div>
+  </section>
+
+  <section class="block" id="land" aria-labelledby="land-h">
+    <div class="sec-head">
+      <h2 id="land-h">Own land or property?</h2>
+      <p>If you own land, lots, or a commercial property in Southeast Houston or anywhere in Texas and would sell, lease, or consider seller financing, send me the address. You get a straight answer on whether it fits.</p>
+    </div>
+    <div class="corridor">
+      <p class="eyebrow">What fits</p>
+      <p>Land and lots · Commercial buildings · Yard and flex space · RV parks and small motels · Seller-finance terms</p>
+    </div>
+    <p style="margin-top:24px"><a class="btn solid" href="#contact" data-goal="Sell a property">Send the address</a></p>
+    <p class="fine" style="margin-top:18px;font-size:14px;color:var(--ink-2)">David Gonzalez is a licensed Texas real estate sales agent (#731581) sponsored by Myhan Realty LLC. If David or 47 Capital Group buys a property as a principal, that license status is disclosed in writing before any agreement.</p>
+  <p style="margin-top:14px;font-size:15px"><a href="/ventures">See what 47 Capital Group buys and builds</a></p>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-h">
+    <div class="about">
+      <div style="display:flex;flex-direction:column;gap:24px">
+      <figure class="photo portrait"><img src="/img/david-gonzalez.jpg" alt="David Gonzalez, REALTOR, 47 Capital Group" loading="lazy" width="400" height="400"></figure>
+      <p class="quote" id="about-h">Position before property. <span>The deal is won before the showing.</span></p>
+      </div>
+      <div class="copy">
+        <p class="eyebrow">David Gonzalez · Texas REALTOR®</p>
+        <p>I run 47 Capital Group as a licensed sales agent sponsored by Myhan Realty LLC. My work is Southeast Houston: East End homes, duplexes, and the commercial corridor running out toward the Ship Channel and the Gulf.</p>
+        <p>I read this market the way an operator reads a territory. Where pressure is building, which blocks are moving, what a property is really worth once the payment, the taxes, and the insurance are on the table. Clients get that read before they commit to anything.</p>
+        <p>Buyers get connected directly with a licensed lender I trust. Sellers get pricing grounded in real comps. Commercial clients get options that include seller financing when the numbers support it.</p>
+        <div class="creds"><span>Licensed in Texas</span><span>HAR member</span><span>Buyer · Seller · Commercial</span><span>English · Español</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="ct-h" style="border-bottom:0">
+    <div class="sec-head">
+      <h2 id="ct-h">Start the conversation</h2>
+      <p>Tell me where you are and what you are working toward. You will hear back from me directly, not a call center.</p>
+    </div>
+    <div class="contact">
+      <div class="direct">
+        <div class="line">
+          <p class="eyebrow">Call or text</p>
+          <p class="v"><a href="tel:+13465975768" style="text-decoration:none">346-597-5768</a><button class="copybtn" type="button" data-copy="346-597-5768">Copy</button></p>
+        </div>
+        <div class="line">
+          <p class="eyebrow">Email</p>
+          <p class="v" style="font-size:18px">david@47capitalgroup.com<button class="copybtn" type="button" data-copy="david@47capitalgroup.com">Copy</button></p>
+        </div>
+        <div class="line">
+          <p class="eyebrow">Brokerage</p>
+          <p style="margin-top:4px">Myhan Realty LLC<br>7900 Westheimer Rd #205<br>Houston, TX 77063</p>
+        </div>
+      </div>
+
+      <form class="lead" id="leadForm" novalidate data-endpoint="">
+        <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-phone">Mobile phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field full"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="f-goal">I want to</label>
+          <select id="f-goal" name="goal">
+            <option>Buy a home</option><option>Buy a duplex</option><option value="Sell a property">Sell a property or land</option><option>Lease or buy commercial space</option><option>Something else</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-when">Timeline</label>
+          <select id="f-when" name="timeline">
+            <option>0 to 3 months</option><option>3 to 6 months</option><option>6 to 12 months</option><option>Just planning</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-msg">Anything I should know</label><textarea id="f-msg" name="message" rows="3" placeholder="Area, budget, property address, questions"></textarea></div>
+        <label class="consent full"><input type="checkbox" id="f-consent" name="sms_consent"><span>By checking this box, I agree to receive calls and text messages from 47 Capital Group about my inquiry at the number above. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out.</span></label>
+        <div class="full"><button class="btn solid" type="submit">Send to David</button></div>
+        <p class="formmsg" id="formMsg" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="brand" href="#top"><b><span>47</span> Capital Group</b><small>Myhan Realty LLC · Katarzyna Myhan, Broker</small></a>
+        <p style="margin-top:14px;max-width:44ch">Real estate, land and development in Southeast Houston. David Gonzalez, licensed Texas sales agent sponsored by Myhan Realty LLC.</p>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="/ventures">Ventures</a></li>
+          <li><a href="https://www.har.com/david-gonzalez/agent_davidtxrea" target="_blank" rel="noopener">HAR.com profile</a></li>
+          <li><a href="https://www.instagram.com/supadave90/" target="_blank" rel="noopener">Instagram · @supadave90</a></li>
+          <li><a href="https://www.facebook.com/DavidTXRealEstate/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Texas disclosures</h4>
+        <ul>
+          <li><a href="https://www.har.com/mhf/terms/dispBrokerInfo?sitetype=aws&amp;cid=731581" target="_blank" rel="noopener">Information About Brokerage Services</a></li>
+          <li><a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">TREC Consumer Protection Notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span class="eho">Equal Housing Opportunity</span>
+      <span>© <span id="yr">2026</span> 47 Capital Group. Brokered by Myhan Realty LLC.</span>
+    </div>
+  </div>
+<p style="margin-top:12px;font-size:14px"><a href="/text">Text David</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">SMS Terms</a></p></footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
+  var ids=["price","down","rate","term","tax","ins"];
+  function calc(){
+    var price=+$("price").value||0, down=Math.min(Math.max(+$("down").value||0,0),100),
+        rate=(+$("rate").value||0)/100/12, n=(+$("term").value||30)*12,
+        taxR=(+$("tax").value||0)/100, ins=+$("ins").value||0;
+    var loan=price*(1-down/100);
+    var pi=rate>0?loan*rate/(1-Math.pow(1+rate,-n)):loan/n;
+    var tax=price*taxR/12, insM=ins/12, mi=down<20?loan*0.0055/12:0;
+    var total=pi+tax+insM+mi;
+    $("total").innerHTML=fmt(total)+"<small>/mo</small>";
+    $("v-pi").textContent=fmt(pi);$("v-tax").textContent=fmt(tax);
+    $("v-ins").textContent=fmt(insM);$("v-mi").textContent=fmt(mi);
+    $("v-cash").textContent=fmt(price*down/100+price*0.03);
+    var pct=function(v){return total>0?(v/total*100)+"%":"0%"};
+    $("b-pi").style.width=pct(pi);$("b-tax").style.width=pct(tax);
+    $("b-ins").style.width=pct(insM);$("b-mi").style.width=pct(mi);
+    document.querySelectorAll(".presets button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(+b.dataset.p===price));
+    });
+  }
+  ids.forEach(function(id){$(id).addEventListener("input",calc)});
+  document.querySelectorAll(".presets button").forEach(function(b){
+    b.addEventListener("click",function(){$("price").value=b.dataset.p;calc()});
+  });
+  calc();
+
+  document.querySelectorAll(".copybtn").forEach(function(b){
+    b.addEventListener("click",function(){
+      var t=b.dataset.copy, done=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1600)};
+      try{navigator.clipboard.writeText(t).then(done,function(){sel(b)})}catch(e){sel(b)}
+    });
+  });
+  function sel(b){var r=document.createRange();r.selectNodeContents(b.parentNode.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+
+  var form=$("leadForm"), msg=$("formMsg");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=$("f-name").value.trim(), phone=$("f-phone").value.trim();
+    if(!name||!phone){msg.hidden=false;msg.textContent="Add your name and a mobile number so David can reach you.";return}
+    var id="262697321857065", parts=name.split(/\s+/), p=new URLSearchParams();
+    p.append("formID",id);p.append("simple_spc",id+"-"+id);p.append("website","");
+    p.append("q2_q2_fullname0[first]",parts.shift());
+    p.append("q2_q2_fullname0[last]",parts.join(" ")||"-");
+    p.append("q3_q3_phone1[full]",phone);
+    p.append("q4_q4_email2",$("f-email").value.trim());
+    p.append("q5_q5_dropdown3",$("f-goal").value);
+    p.append("q6_q6_dropdown4",$("f-when").value);
+    p.append("q7_q7_textarea5",$("f-msg").value.trim());
+    if($("f-consent").checked)p.append("q8_q8_checkbox6[]","I agree to receive calls and texts from 47 Capital Group about my inquiry. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out.");
+    p.append("q9_q9_textbox7",location.hostname||"47capitalgroup.com");
+    var btn=form.querySelector("button[type=submit]");btn.disabled=true;btn.textContent="Sending";
+    fetch("https://submit.jotform.com/submit/"+id,{method:"POST",mode:"no-cors",body:p})
+      .then(function(){form.reset();msg.hidden=false;msg.textContent="Received. David will reach out directly, usually the same day. For anything urgent, call or text 346-597-5768."})
+      .catch(function(){msg.hidden=false;msg.textContent="That did not go through. Call or text David at 346-597-5768."})
+      .then(function(){btn.disabled=false;btn.textContent="Send to David"});
+  });
+  $("yr").textContent=new Date().getFullYear();
+})();
+</script>
+
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-goal]");if(!a)return;var g=document.getElementById("f-goal");if(g){g.value=a.getAttribute("data-goal");g.dispatchEvent(new Event("change",{bubbles:true}));}});</script>
+<script>
+(function(){document.querySelectorAll('.vcard').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-v');var f=b.querySelector('.vf');var v=document.createElement('video');v.src='/watch/'+k+'.mp4';v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';f.innerHTML='';f.appendChild(v);document.querySelectorAll('.vcard video').forEach(function(o){if(o!==v)o.pause()});v.play&&v.play().catch(function(){});},{once:true});});})();
+</script>
+</body>
+</html>

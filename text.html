@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Text David Gonzalez, Myhan Realty LLC, about buying, selling or renting in Southeast Houston.">
+<link rel="canonical" href="https://47capitalgroup.com/text">
+<meta property="og:title" content="Text David | 47 Capital Group">
+<meta property="og:description" content="Text David Gonzalez, Myhan Realty LLC, about buying, selling or renting in Southeast Houston.">
+<meta property="og:url" content="https://47capitalgroup.com/text">
+<meta property="og:image" content="https://47capitalgroup.com/img/unit-b-1.jpg">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<title>Text David | 47 Capital Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#ECEAE4;
+  --surface:#F6F5F1;
+  --ink:#15191B;
+  --ink-2:#4A5357;
+  --line:#CFCCC3;
+  --steel:#24454A;
+  --steel-ink:#F2F0EA;
+  --amber:#A8741A;
+  --amber-soft:#E9D6AE;
+  --seg-1:#24454A;
+  --seg-2:#6D8C8F;
+  --seg-3:#A8741A;
+  --seg-4:#C9B48A;
+  --display:"Big Shoulders Display","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --body:"Instrument Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#101416;--surface:#172023;--ink:#E8E5DD;--ink-2:#A3ABAD;--line:#2B3639;
+    --steel:#1E3A3F;--steel-ink:#E8E5DD;--amber:#E0AE4E;--amber-soft:#3A301C;
+    --seg-1:#7FA6A9;--seg-2:#4C6E72;--seg-3:#E0AE4E;--seg-4:#8C7A55;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#101416;--surface:#172023;--ink:#E8E5DD;--ink-2:#A3ABAD;--line:#2B3639;
+  --steel:#1E3A3F;--steel-ink:#E8E5DD;--amber:#E0AE4E;--amber-soft:#3A301C;
+  --seg-1:#7FA6A9;--seg-2:#4C6E72;--seg-3:#E0AE4E;--seg-4:#8C7A55;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;padding-inline:20px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--wrap);margin-inline:auto}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.95;letter-spacing:.005em;text-wrap:balance;margin:0;text-transform:uppercase}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--ground);border-bottom:1px solid var(--line);margin-inline:-20px;padding:12px 20px}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand b{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.02em;text-transform:uppercase}
+.brand b span{color:var(--amber)}
+.brand small{font-family:var(--body);font-size:13px;font-weight:600;color:var(--ink-2);margin-top:4px;letter-spacing:.02em}
+nav.main{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav.main a{text-decoration:none;color:var(--ink-2)}
+nav.main a:hover{color:var(--ink)}
+.call{font-family:var(--mono);font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--ink);padding:8px 14px;white-space:nowrap}
+.call:hover{background:var(--ink);color:var(--ground)}
+@media (max-width:900px){nav.main{display:none}}
+@media (max-width:420px){.call{font-size:12.5px;padding:7px 10px}.brand b{font-size:21px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-block:72px 64px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(52px,7.4vw,104px);margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lede{max-width:560px;margin-top:26px;font-size:19px;color:var(--ink-2)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;font-weight:600;font-size:16px;text-decoration:none;padding:14px 22px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:var(--body)}
+.btn.solid{background:var(--ink);color:var(--ground)}
+.btn.solid:hover{background:var(--steel);border-color:var(--steel);color:var(--steel-ink)}
+.btn:not(.solid):hover{background:var(--surface)}
+.territory{background:var(--steel);color:var(--steel-ink);padding:22px}
+.territory .eyebrow{color:color-mix(in srgb,var(--steel-ink) 70%,transparent)}
+.zips{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:color-mix(in srgb,var(--steel-ink) 22%,transparent);margin-top:16px;border:1px solid color-mix(in srgb,var(--steel-ink) 22%,transparent)}
+.zip{background:var(--steel);padding:14px 14px 16px}
+.zip .z{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;letter-spacing:.02em}
+.zip .n{font-size:13px;margin-top:6px;color:color-mix(in srgb,var(--steel-ink) 78%,transparent);line-height:1.35}
+.territory .foot{font-family:var(--mono);font-size:12px;margin-top:14px;color:color-mix(in srgb,var(--steel-ink) 70%,transparent)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:40px;padding-block:48px}}
+
+/* photos */
+.photo{margin:0;position:relative;overflow:hidden;background:var(--line)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:0;bottom:0;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#F2F0EA;background:rgba(21,25,27,.72);padding:7px 10px}
+.band{margin-top:0;aspect-ratio:21/8;max-width:100%}
+@media (max-width:700px){.band{aspect-ratio:4/3}}
+.svc .photo{aspect-ratio:4/3;max-width:100%;margin-bottom:6px}
+.case{position:relative;isolation:isolate}
+.case::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,25,27,.55),rgba(21,25,27,.92)),var(--case-img) center/cover no-repeat}
+.case,.case h3{color:#F2F0EA}
+.case .eyebrow,.case .facts{color:rgba(242,240,234,.72)!important}
+.case p{color:rgba(242,240,234,.86)}
+.gallery{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;aspect-ratio:3/2;max-width:100%}
+.gallery .photo:first-child{grid-row:1/3}
+.portrait{aspect-ratio:1/1;max-width:280px;width:100%}
+.night{aspect-ratio:21/7;max-width:100%;margin-bottom:48px}
+@media (max-width:700px){.night{aspect-ratio:16/9}}
+
+/* sections */
+section.block{padding-block:88px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:end;margin-bottom:48px}
+.sec-head h2{font-size:clamp(40px,5vw,68px)}
+.sec-head p{color:var(--ink-2);max-width:60ch}
+@media (max-width:800px){.sec-head{grid-template-columns:1fr;gap:18px}section.block{padding-block:64px}}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.svc{padding:26px 26px 30px 0;display:flex;flex-direction:column;gap:12px}
+.svc+.svc{padding-left:26px;border-left:1px solid var(--line)}
+.svc h3{font-size:34px}
+.svc p{color:var(--ink-2)}
+.svc ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15.5px}
+.svc li{padding-left:16px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:2px;background:var(--amber)}
+@media (max-width:860px){.services{grid-template-columns:1fr}.svc,.svc+.svc{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:step}
+.step{padding:22px 22px 22px 0;border-top:1px solid var(--line)}
+.step+.step{padding-left:22px}
+.step .num{font-family:var(--mono);font-size:13px;color:var(--amber);font-weight:500}
+.step h3{font-size:26px;margin:10px 0 8px}
+.step p{font-size:15.5px;color:var(--ink-2)}
+@media (max-width:860px){.process{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0}}
+@media (max-width:520px){.process{grid-template-columns:1fr}.step,.step+.step{padding-left:0}}
+
+/* numbers */
+.calc{display:grid;grid-template-columns:1fr 1.1fr;gap:0;background:var(--surface);border:1px solid var(--line)}
+.calc .inputs{padding:28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button{font-family:var(--mono);font-size:14px;padding:8px 12px;border:1px solid var(--line);background:var(--ground);color:var(--ink);cursor:pointer}
+.presets button[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:13px;font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--ground);border:1px solid var(--line);padding:11px 12px;border-radius:0;width:100%}
+input.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.calc .out{padding:28px;display:flex;flex-direction:column;gap:20px}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(64px,8vw,96px);line-height:.9;font-variant-numeric:tabular-nums}
+.big small{font-family:var(--body);font-weight:500;font-size:16px;color:var(--ink-2);margin-left:6px}
+.bar{display:flex;height:14px;width:100%;background:var(--line)}
+.bar span{display:block;height:100%;transition:width .3s ease}
+.legend{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.legend div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:10px;vertical-align:middle}
+.legend .mono{font-weight:500}
+.cash{display:flex;justify-content:space-between;gap:12px;background:var(--amber-soft);padding:14px 16px;font-size:15.5px}
+.fine{font-size:13px;color:var(--ink-2);line-height:1.5}
+@media (max-width:860px){.calc{grid-template-columns:1fr}.calc .inputs{border-right:0;border-bottom:1px solid var(--line)}}
+@media (max-width:420px){.row2{grid-template-columns:1fr}.calc .inputs,.calc .out{padding:20px}}
+
+/* proof */
+.proof{display:grid;grid-template-columns:1fr;gap:24px}
+.listings{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.listing{border:1px solid var(--ink);display:flex;flex-direction:column;background:var(--surface)}
+.listing .body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:14px}
+.listing h3{font-size:clamp(30px,3.2vw,40px)}
+.listing .price{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
+.listing .price small{font-family:var(--body);font-weight:500;font-size:15px;color:var(--ink-2);margin-left:4px}
+.listing dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15.5px}
+.listing dt{color:var(--ink-2)}
+.listing dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.listing .gallery{aspect-ratio:3/2}
+.lot{aspect-ratio:4/3;max-width:100%;background:var(--steel);display:flex;align-items:flex-end}
+.tag.sale{background:var(--steel);color:var(--steel-ink)}
+.case{min-height:380px}
+.proof.with-photo{grid-template-columns:1.25fr 1fr;align-items:stretch}
+.closing{margin:0;aspect-ratio:3/4;max-width:100%}
+@media (max-width:860px){.proof.with-photo{grid-template-columns:1fr}.closing{aspect-ratio:4/5}}
+@media (max-width:860px){.listings{grid-template-columns:1fr}.listing .body{padding:22px}}
+.case{background:var(--ink);color:var(--ground);padding:36px;display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.case .eyebrow{color:color-mix(in srgb,var(--ground) 65%,transparent)}
+.case h3{font-size:clamp(38px,4.4vw,56px)}
+.case p{color:color-mix(in srgb,var(--ground) 80%,transparent);max-width:52ch}
+.case .facts{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--mono);font-size:13.5px;color:color-mix(in srgb,var(--ground) 80%,transparent)}
+.lease{border:1px solid var(--ink);padding:30px;display:flex;flex-direction:column;gap:14px}
+.tag{align-self:flex-start;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--amber);color:#15191B;padding:4px 8px}
+.lease h3{font-size:36px}
+.lease dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15.5px}
+.lease dt{color:var(--ink-2)}
+.lease dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+@media (max-width:860px){.proof{grid-template-columns:1fr}.case,.lease{padding:26px}}
+
+/* territory table */
+.map{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.map > div{padding:20px 20px 22px 0;border-bottom:1px solid var(--line)}
+.map > div:not(:nth-child(3n+1)){padding-left:20px;border-left:1px solid var(--line)}
+.map .z{font-family:var(--display);font-weight:800;font-size:44px;line-height:1}
+.map .n{font-size:15px;color:var(--ink-2);margin-top:6px}
+.corridor{margin-top:40px;display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline}
+.corridor p{font-size:16.5px}
+@media (max-width:760px){.map{grid-template-columns:1fr 1fr}.map > div:not(:nth-child(3n+1)){padding-left:0;border-left:0}.map > div:nth-child(even){padding-left:18px;border-left:1px solid var(--line)}.corridor{grid-template-columns:1fr;gap:8px}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}
+.about .quote{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.08;text-transform:uppercase;text-wrap:balance}
+.about .quote span{color:var(--amber)}
+.about .copy{display:flex;flex-direction:column;gap:16px;max-width:62ch}
+.about .copy p{color:var(--ink-2)}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.creds span{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);padding:5px 9px}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+.direct{display:flex;flex-direction:column;gap:22px}
+.direct .line{border-top:1px solid var(--line);padding-top:14px}
+.direct .v{font-family:var(--mono);font-size:22px;font-weight:500;margin-top:4px;word-break:break-word;user-select:all}
+.copybtn{font-family:var(--mono);font-size:12px;border:1px solid var(--line);background:transparent;color:var(--ink-2);padding:4px 8px;cursor:pointer;margin-left:10px;vertical-align:middle}
+form.lead{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--surface);border:1px solid var(--line);padding:28px}
+form.lead .full{grid-column:1/-1}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.consent input{width:18px;height:18px;margin-top:2px;flex:none}
+.formmsg{grid-column:1/-1;background:var(--amber-soft);padding:14px 16px;font-size:15.5px}
+@media (max-width:860px){.contact{grid-template-columns:1fr;gap:36px}}
+@media (max-width:520px){form.lead{grid-template-columns:1fr;padding:20px}}
+
+/* footer */
+footer.site{padding-block:48px 56px;font-size:14px;color:var(--ink-2)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.ft h4{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--ink);margin:0 0 12px}
+.ft ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ft .brand b{font-size:28px;color:var(--ink)}
+.ft .brand small{font-size:15px}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px}
+.legal .eho{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:760px){.ft{grid-template-columns:1fr}}
+</style>
+
+
+<style>
+.lg-top{max-width:var(--wrap);margin:0 auto;padding:20px 16px;display:flex;justify-content:space-between;align-items:center}
+.lg-top a{color:var(--ink);text-decoration:none;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.02em;text-transform:uppercase}
+.lg-top nav a{font-family:var(--body);font-weight:500;font-size:15px;text-transform:none;letter-spacing:0;margin-left:18px;color:var(--ink-2)}
+.lg-main{max-width:760px;margin:0 auto;padding:24px 16px 64px;color:var(--ink);font-family:var(--body);line-height:1.6}
+.lg-main h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1.05;margin:8px 0 16px;text-transform:uppercase}
+.lg-main h2{font-family:var(--display);font-weight:600;font-size:24px;margin:32px 0 8px;text-transform:uppercase}
+.lg-main p,.lg-main li{font-size:17px;color:var(--ink-2)}
+.lg-main a{color:var(--steel)}
+.lg-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:24px 0}
+.lg-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+</style></head>
+<body>
+<header class="lg-top"><a href="/">47 Capital Group</a><nav><a href="/text">Text</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></header>
+<main class="lg-main"><p class="lg-eyebrow">Text with David</p>
+<h1>Get a text back from David</h1>
+<p>Use the chat button in the bottom corner of this page to send David Gonzalez a message. Leave your name, mobile number and what you are looking for. David will text you back about buying, selling, renting or investing in Southeast Houston.</p>
+<div class="lg-card">
+<h2 style="margin-top:0">What to expect</h2>
+<ul>
+<li>Texts come from David Gonzalez, Myhan Realty LLC.</li>
+<li>You will get replies to your questions, home and property matches, appointment reminders and occasional market updates.</li>
+<li>Message frequency varies. Message and data rates may apply.</li>
+<li>Reply STOP at any time to opt out. Reply HELP for help.</li>
+<li>Consent to receive texts is not a condition of any purchase or service.</li>
+</ul>
+<p style="margin-bottom:0">Read the <a href="/terms">SMS Terms</a> and <a href="/privacy">Privacy Policy</a>.</p>
+</div>
+<p>Prefer email? Write to <a href="mailto:david@47capitalgroup.com">david@47capitalgroup.com</a>.</p></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="brand" href="#top"><b><span>47</span> Capital Group</b><small>Myhan Realty LLC · Katarzyna Myhan, Broker</small></a>
+        <p style="margin-top:14px;max-width:44ch">Residential and commercial real estate in Southeast Houston. David Gonzalez, licensed Texas sales agent sponsored by Myhan Realty LLC.</p>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://www.har.com/david-gonzalez/agent_davidtxrea" target="_blank" rel="noopener">HAR.com profile</a></li>
+          <li><a href="https://www.instagram.com/supadave90/" target="_blank" rel="noopener">Instagram · @supadave90</a></li>
+          <li><a href="https://www.facebook.com/DavidTXRealEstate/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://gaiainterlockingbrick.com" target="_blank" rel="noopener">Gaia Interlocking Brick</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Texas disclosures</h4>
+        <ul>
+          <li><a href="https://www.har.com/mhf/terms/dispBrokerInfo?sitetype=aws&amp;cid=731581" target="_blank" rel="noopener">Information About Brokerage Services</a></li>
+          <li><a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">TREC Consumer Protection Notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span class="eho">Equal Housing Opportunity</span>
+      <span>© <span id="yr">2026</span> 47 Capital Group. Brokered by Myhan Realty LLC.</span>
+    </div>
+  </div>
+<p style="margin-top:12px;font-size:14px"><a href="/text">Text David</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">SMS Terms</a></p></footer>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6ac4e507afb4761e05b5c7f8" data-source="WEB_USER"></script>
+</body>
+</html>
